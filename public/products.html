@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nos Produits - TechStore</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- Google AdSense : annonces automatiques -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3718765427390755"
+     crossorigin="anonymous"></script>
+
+<style>
+* {margin:0; padding:0; box-sizing:border-box;}
+body {font-family:'Poppins', sans-serif; background:#f8f9fa; color:#333;}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #2c2c2c, #1a1a1a);
+    color: #f4e0a6;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+header .logo {font-size:1.8em; font-weight:700; color:#f4e0a6;}
+header nav ul {list-style:none; display:flex; gap:25px;}
+header nav ul li a {text-decoration:none; color:#fff; font-weight:500; padding:8px 15px; border-radius:20px;}
+header nav ul li a:hover, header nav ul li a.active {background:#c19a40; color:#111;}
+
+/* HEADER CONTENT */
+.header-content {text-align:center; margin:80px auto 0;}
+.header-content h1 {font-size:2.5rem; color:#f4e0a6;}
+.header-content p {color:#c19a40; margin-top:10px;}
+
+/* PRODUITS SECTION */
+.products {padding:70px 30px; text-align:center;}
+.products h2 {font-size:2rem; color:#c19a40; margin-bottom:40px; position: relative;}
+.products h2::after {content:""; display:block; width:80px; height:4px; background:#c19a40; margin:10px auto 0; border-radius:2px;}
+.product-grid {display:flex; flex-wrap:wrap; justify-content:center; gap:30px;}
+.product-card {
+    background:#fff;
+    border-radius:15px;
+    padding:20px;
+    width:270px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.1);
+    transition:transform 0.3s ease, box-shadow 0.3s ease;
+    opacity:0;
+    transform:translateY(60px);
+}
+.product-card.show {opacity:1; transform:translateY(0);}
+.product-card:hover {transform:translateY(-10px); box-shadow:0 10px 30px rgba(0,0,0,0.15);}
+.product-card img {width:100%; border-radius:10px; margin-bottom:15px; transition:transform 0.4s ease;}
+.product-card img:hover {transform:scale(1.05);}
+.product-card h3 {color:#222; font-size:1.3rem; margin-bottom:8px;}
+.product-card p {font-size:0.95rem; color:#555; margin-bottom:12px;}
+.product-card .price {font-weight:bold; color:#c19a40; margin-bottom:10px;}
+
+/* BOUTONS ALIGNÉS */
+.btn-group {display:flex; justify-content:space-between; gap:10px;}
+.btn-group .btn {flex:1; text-align:center; display:inline-block; padding:10px 0; background:#c19a40; color:#111; text-decoration:none; border-radius:5px; font-weight:600; transition:all 0.3s ease;}
+.btn-group .btn:hover {background:#a8842f; color:#fff;}
+
+/* FOOTER */
+footer {background:#111; color:#f4e0a6; text-align:center; padding:20px; margin-top:50px;}
+
+/* RESPONSIVE */
+@media(max-width:768px){.product-grid{flex-direction:column; align-items:center;}}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">TechStore</div>
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="products.html" class="active">Produits</a></li>
+            <li><a href="cart.html" class="cart-link">Panier (<span id="cart-count">0</span>)</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="header-content">
+    <h1>Nos Produits</h1>
+    <p>Découvrez notre collection d’AirPods et d’accessoires exclusifs</p>
+</div>
+
+<!-- Google AdSense automatique -->
+<div style="margin:20px auto; text-align:center;">
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>
+         (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+</div>
+
+<!-- PRODUITS -->
+<section class="products">
+    <h2>Produits phares</h2>
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img src="im.jpg" alt="AirPods Pro">
+            <h3>AirPods Pro</h3>
+            <p>Son spatial immersif, réduction active du bruit et confort incomparable.</p>
+            <div class="price">100€</div>
+            <div class="btn-group">
+                <a href="product-details.html" class="btn view-btn">Voir plus</a>
+                <a href="#" class="btn add-btn">Ajouter au panier</a>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="airpods2.jpg" alt="AirPods 3">
+            <h3>AirPods 3</h3>
+            <p>Design compact, autonomie longue et résistance à la transpiration.</p>
+            <div class="price">80€</div>
+            <div class="btn-group">
+                <a href="product-details.html" class="btn view-btn">Voir plus</a>
+                <a href="#" class="btn add-btn">Ajouter au panier</a>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="im1.jpg" alt="AirPods Max">
+            <h3>AirPods Max</h3>
+            <p>Son haute fidélité et confort luxueux.</p>
+            <div class="price">599€</div>
+            <div class="btn-group">
+                <a href="product-details.html" class="btn view-btn">Voir plus</a>
+                <a href="#" class="btn add-btn">Ajouter au panier</a>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="airpods4.jpg" alt="Étui AirPods">
+            <h3>Étui AirPods</h3>
+            <p>Protection élégante pour vos écouteurs.</p>
+            <div class="price">15€</div>
+            <div class="btn-group">
+                <a href="product-details.html" class="btn view-btn">Voir plus</a>
+                <a href="#" class="btn add-btn">Ajouter au panier</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<script>
+// Animation produits
+const cards = document.querySelectorAll('.product-card');
+const observer = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+        if(entry.isIntersecting){ entry.target.classList.add('show'); }
+    });
+},{threshold:0.2});
+cards.forEach(card=>observer.observe(card));
+
+// PANIER
+let cart = JSON.parse(localStorage.getItem('cart')) || [];
+const cartCount = document.getElementById('cart-count');
+cartCount.textContent = cart.length;
+
+const addButtons = document.querySelectorAll('.add-btn');
+addButtons.forEach(btn=>{
+    btn.addEventListener('click',(e)=>{
+        e.preventDefault();
+        const card = btn.closest('.product-card');
+        const product = {
+            name: card.querySelector('h3').textContent,
+            price: card.querySelector('.price').textContent,
+            img: card.querySelector('img').src,
+            quantity: 1
+        };
+        cart.push(product);
+        localStorage.setItem('cart', JSON.stringify(cart));
+        cartCount.textContent = cart.length;
+        alert(product.name + " a été ajouté au panier !");
+    });
+});
+</script>
+
+</body>
+</html>

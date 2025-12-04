@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Détails Produit - TechStore</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+
+<!-- Google AdSense : annonces automatiques -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3718765427390755"
+     crossorigin="anonymous"></script>
+<style>
+    
+* {margin:0; padding:0; box-sizing:border-box;}
+body {font-family:'Poppins', sans-serif; background:#f8f9fa; color:#333;}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #2c2c2c, #1a1a1a);
+    color: #f4e0a6;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+header .logo {font-size:1.8em; font-weight:700; color:#f4e0a6;}
+header nav ul {list-style:none; display:flex; gap:25px;}
+header nav ul li a {text-decoration:none; color:#fff; font-weight:500; padding:8px 15px; border-radius:20px;}
+header nav ul li a:hover, header nav ul li a.active {background:#c19a40; color:#111;}
+
+/* PRODUIT PRINCIPAL */
+.product-details {max-width:900px; margin:50px auto; display:flex; gap:40px; flex-wrap:wrap; align-items:center;}
+.product-details img {width:100%; max-width:400px; border-radius:15px;}
+.product-info {flex:1;}
+.product-info h2 {color:#c19a40; margin-bottom:20px;}
+.product-info p {margin-bottom:15px;}
+.product-info .price {font-weight:bold; color:#c19a40; margin-bottom:20px; font-size:1.3rem;}
+.product-info .btn {padding:10px 25px; background:#c19a40; color:#111; text-decoration:none; border-radius:5px; font-weight:600; transition:0.3s;}
+.product-info .btn:hover {background:#a8842f; color:#fff;}
+
+/* PRODUITS SIMILAIRES */
+.similar-products {max-width:1000px; margin:50px auto; padding:0 20px;}
+.similar-products h3 {color:#c19a40; margin-bottom:30px; text-align:center;}
+.similar-grid {display:flex; flex-wrap:wrap; gap:30px; justify-content:center;}
+.similar-card {background:#fff; border-radius:15px; padding:20px; width:220px; box-shadow:0 6px 20px rgba(0,0,0,0.1); transition:transform 0.3s ease; opacity:0; transform:translateY(60px);}
+.similar-card.show {opacity:1; transform:translateY(0);}
+.similar-card img {width:100%; border-radius:10px; margin-bottom:10px;}
+.similar-card h4 {color:#222; margin-bottom:8px;}
+.similar-card .price {font-weight:bold; color:#c19a40; margin-bottom:10px;}
+.similar-card .btn {display:inline-block; padding:8px 15px; background:#c19a40; color:#111; text-decoration:none; border-radius:5px; font-weight:600; transition:0.3s; width:100%; text-align:center;}
+.similar-card .btn:hover {background:#a8842f; color:#fff;}
+
+/* BOUTON RETOUR */
+.back-btn {display:inline-block; margin:20px 0; padding:8px 20px; background:#111; color:#f4e0a6; text-decoration:none; border-radius:5px; transition:0.3s;}
+.back-btn:hover {background:#c19a40; color:#111;}
+
+/* FOOTER */
+footer {background:#111; color:#f4e0a6; text-align:center; padding:20px; margin-top:50px;}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">TechStore</div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="products.html" class="active">Produits</a></li>
+            <li><a href="cart.html" class="cart-link">Panier (<span id="cart-count">0</span>)</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- PRODUIT PRINCIPAL -->
+<div class="product-details">
+    <img src="im.jpg" alt="AirPods Pro">
+    <div class="product-info">
+        <h2>AirPods Pro</h2>
+        <p>Son spatial immersif, réduction active du bruit et confort incomparable.</p>
+        <div class="price">100€</div>
+        <a href="#" class="btn add-btn">Ajouter au panier</a>
+        <a href="products.html" class="back-btn">← Retour aux produits</a>
+    </div>
+</div>
+
+<!-- PRODUITS SIMILAIRES -->
+<section class="similar-products">
+    <h3>Produits similaires</h3>
+    <div class="similar-grid">
+        <div class="similar-card">
+            <img src="airpods2.jpg" alt="AirPods 3">
+            <h4>AirPods 3</h4>
+            <div class="price">80€</div>
+            <a href="#" class="btn add-btn">Ajouter au panier</a>
+        </div>
+        <div class="similar-card">
+            <img src="im1.jpg" alt="AirPods Max">
+            <h4>AirPods Max</h4>
+            <div class="price">599€</div>
+            <a href="#" class="btn add-btn">Ajouter au panier</a>
+        </div>
+        <div class="similar-card">
+            <img src="airpods4.jpg" alt="Étui AirPods">
+            <h4>Étui AirPods</h4>
+            <div class="price">15€</div>
+            <a href="#" class="btn add-btn">Ajouter au panier</a>
+        </div>
+        <div class="similar-card">
+            <img src="airpods5.jpg" alt="Chargeur AirPods">
+            <h4>Chargeur AirPods</h4>
+            <div class="price">39€</div>
+            <a href="#" class="btn add-btn">Ajouter au panier</a>
+        </div>
+        <div class="similar-card">
+            <img src="airpods6.jpg" alt="Embouts AirPods">
+            <h4>Embouts AirPods</h4>
+            <div class="price">20€</div>
+            <a href="#" class="btn add-btn">Ajouter au panier</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 TechStore | Tous droits réservés</p>
+</footer>
+
+<script>
+// COMPTEUR PANIER
+let cart = JSON.parse(localStorage.getItem('cart')) || [];
+const cartCount = document.getElementById('cart-count');
+cartCount.textContent = cart.length;
+
+// AJOUT AU PANIER
+const addButtons = document.querySelectorAll('.add-btn');
+addButtons.forEach(btn=>{
+    btn.addEventListener('click', e=>{
+        e.preventDefault();
+        const card = btn.closest('.product-details, .similar-card');
+        const product = {
+            name: card.querySelector('h2, h4').textContent,
+            price: card.querySelector('.price').textContent,
+            img: card.querySelector('img').src,
+            quantity: 1
+        };
+        cart.push(product);
+        localStorage.setItem('cart', JSON.stringify(cart));
+        cartCount.textContent = cart.length;
+        alert(product.name + " a été ajouté au panier !");
+    });
+});
+
+// ANIMATION PRODUITS SIMILAIRES
+const similarCards = document.querySelectorAll('.similar-card');
+const observer = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+        if(entry.isIntersecting){ entry.target.classList.add('show'); }
+    });
+},{threshold:0.2});
+similarCards.forEach(card=>observer.observe(card));
+</script>
+
+</body>
+</html>
